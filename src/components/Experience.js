@@ -7,6 +7,8 @@ const experiences = [
     title: 'Senior Software Engineer',
     period: 'Dec 2021 - Present',
     details: [
+      'Owned frontend launch work for The Drop, aligning animations and responsive layouts with Figma designs and defining UI behavior with backend engineers for partner disclosures and card-network redemption delays',
+      'Built a Claude Code visual QA skill that uses Jira tickets and Git diffs to select affected screens and components, then generates before-and-after screenshots across iOS, Android, and web at relevant device sizes',
       'Led technical design and implementation of a Backend-for-Frontend and built a Protobuf-based web renderer for dynamically generated merchant and product pages',
       'Built a React content management platform for Grubhub+, reducing production incidents related to page performance and legal copy',
       'Consolidated restaurant offers and promotions across enterprise and small-business portals, reducing duplicated platform maintenance',
