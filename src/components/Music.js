@@ -27,6 +27,28 @@ export default function Music() {
           listen on Bandcamp ↗
         </a>
       </div>
+      <div style={{ border: '1px solid var(--fg-faint)', borderRadius: 8, padding: '1.5rem', marginTop: '1rem' }}>
+        <p style={{ color: 'var(--fg-dim)', fontSize: '0.85rem', marginBottom: '0.5rem' }}>
+          demos and works in progress
+        </p>
+        <h2 style={{ fontSize: 'clamp(1.5rem, 4vw, 2rem)', marginBottom: '0.75rem' }}>
+          On Samply
+        </h2>
+        <iframe
+          src="https://samply.app/embed/46ed9603-305d-44a9-849d-d8f0a8f31a54?si=sUxJEaYbIBMM1tIPK5MFHPm2g2r2"
+          title="Eric Feinstein's music on Samply"
+          allow="autoplay"
+          loading="lazy"
+          style={{ width: '100%', height: 340, border: 0, borderRadius: 4, display: 'block', marginBottom: '1rem' }}
+        />
+        <a
+          href="https://samply.app/p/46ed9603-305d-44a9-849d-d8f0a8f31a54?si=sUxJEaYbIBMM1tIPK5MFHPm2g2r2"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          open on Samply ↗
+        </a>
+      </div>
     </div>
   );
 }

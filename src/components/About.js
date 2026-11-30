@@ -43,14 +43,20 @@ export default function About() {
         </div>
 
         <p style={{ fontSize: '1.1rem', lineHeight: 1.7 }}>
-          With over 7 years of experience, I am a front-end software engineer with a strong
-          foundation in computer science and extensive knowledge of modern TypeScript and React.
-          I thrive on collaborating with designers, product owners, and fellow engineers to
-          create outstanding user experiences.
+          I'm a senior frontend engineer with over 7 years of experience in React, TypeScript,
+          frontend architecture, and API integration. I work across technical design, platform
+          delivery, and mentorship, partnering with designers and product teams to build useful,
+          reliable experiences.
         </p>
         <p style={{ marginTop: '1.5rem' }}>
+          <a href="mailto:erichfeinstein@gmail.com">email me ↗</a>
+          {' · '}
           <a href="https://github.com/erichfeinstein" target="_blank" rel="noopener noreferrer">
             see my work on GitHub ↗
+          </a>
+          {' · '}
+          <a href="https://www.linkedin.com/in/eric-feinstein" target="_blank" rel="noopener noreferrer">
+            connect on LinkedIn ↗
           </a>
         </p>
       </div>
