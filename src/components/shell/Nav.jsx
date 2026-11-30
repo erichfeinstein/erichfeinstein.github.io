@@ -6,7 +6,6 @@ const SECTIONS = [
   { label: 'experience', path: '/experience' },
   { label: 'skills',     path: '/skills' },
   { label: 'music',      path: '/music' },
-  { label: 'blog',       path: '/blog' },
 ];
 
 const isActive = (pathname, path) => {

@@ -7,8 +7,6 @@ import Skills from './components/Skills';
 import Music from './components/Music';
 import Nav from './components/shell/Nav';
 import Intro from './components/shell/Intro';
-import BlogList from './components/blog/BlogList';
-import BlogPost from './components/blog/BlogPost';
 
 const Background = lazy(() => import('./components/shell/Background'));
 
@@ -34,8 +32,6 @@ function App() {
               <Route path="/experience" element={<Experience />} />
               <Route path="/skills" element={<Skills />} />
               <Route path="/music" element={<Music />} />
-              <Route path="/blog" element={<BlogList />} />
-              <Route path="/blog/:slug" element={<BlogPost />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </motion.div>

@@ -10,15 +10,11 @@
     "@react-three/fiber": "^8.18.0",
     "d3-force": "^3.0.0",
     "framer-motion": "^12.38.0",
-    "front-matter": "^4.0.2",
     "gh-pages": "^6.3.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
-    "react-markdown": "^10.1.0",
     "react-router-dom": "^6.30.3",
     "react-scripts": "^5.0.1",
-    "react-syntax-highlighter": "^16.1.1",
-    "remark-gfm": "^4.0.1",
     "three": "^0.184.0"
   },
   "scripts": {
@@ -50,17 +46,10 @@
   "devDependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/react": "^16.3.2",
-    "raw-loader": "^4.0.2"
+    "@testing-library/react": "^16.3.2"
   },
   "browser": {
     "fs": false,
     "path": false
-  },
-  "jest": {
-    "moduleNameMapper": {
-      "^../lib/posts$": "<rootDir>/src/lib/posts.node.js",
-      "^./posts$": "<rootDir>/src/lib/posts.node.js"
-    }
   }
 }

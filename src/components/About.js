@@ -48,6 +48,11 @@ export default function About() {
           I thrive on collaborating with designers, product owners, and fellow engineers to
           create outstanding user experiences.
         </p>
+        <p style={{ marginTop: '1.5rem' }}>
+          <a href="https://github.com/erichfeinstein" target="_blank" rel="noopener noreferrer">
+            see my work on GitHub ↗
+          </a>
+        </p>
       </div>
 
       {/* Offset so the card's top aligns with 'eric feinstein', not '// whoami' */}
